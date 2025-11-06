@@ -1,0 +1,9 @@
+# app/config.py
+import os
+from dotenv import load_dotenv
+
+load_dotenv()
+
+ADMIN_DATABASE_URL = os.getenv("ADMIN_DATABASE_URL")
+SANDBOX_DATABASE_URL = os.getenv("SANDBOX_DATABASE_URL")
+LIVE_DATABASE_URL = os.getenv("LIVE_DATABASE_URL")
